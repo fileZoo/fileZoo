@@ -3,6 +3,7 @@
 ## Hey, I'm File!
 
 I'm a French student in BTS CIEL (computer science & networks) at Lycée Diderot Paris 19
+
 I build tools for video editors, mostly because I got tired of doing the boring parts by hand  
 when I'm not coding I'm usually editing videos or doing motion design
 
