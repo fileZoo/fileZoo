@@ -1,5 +1,3 @@
-<img align="right" width="220" src="./images/slvb.png" alt="SheLookVeryBad logo" />
-
 ## Hey, I'm File!
 
 I'm a French student in BTS CIEL (computer science & networks) at Lycée Diderot Paris 19
